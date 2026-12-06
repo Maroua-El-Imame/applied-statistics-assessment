@@ -23,6 +23,7 @@ This notebook documents the development and completion of the tasks assigned for
 
 This project analyses and visualises the Iris dataset as part of my coursework. The README provides an overview of the analysis, explains how to set up the environment, and outlines how to run the code.  
 It is intended for readers with a computing background who may be unfamiliar with the specific tools and libraries used in the project.
+
 <br>
 
 ## Assessment Problems
@@ -31,15 +32,16 @@ It is intended for readers with a computing background who may be unfamiliar wit
 
     This part investigates the distribution of petal lengths in the Iris dataset through statistical analysis and visualization. By plotting histograms and overlaying normal distribution curves, the analysis aims to understand the patterns and variability in petal length across all 150 flowers and compare the three iris species.  
     The goal is to explore the differences between species and evaluate whether a normal distribution provides a suitable representation of petal length data. 
-<br>
+    <br>
 <br>
 
 ___
 
 *   Problem 2: Correlation Between Petal Length and Petal Width
 
-<br>
--
+    This part investigates the relationship between petal length and petal width in the Iris dataset through statistical analysis and visualisation. By calculating Pearson correlation coefficients and creating scatter plots with linear regression lines, the analysis examines the relationship across all 150 flowers and within each of the three Iris species.
+
+    The goal is to explore and compare the strength and direction of the linear relationship between petal length and petal width across the complete dataset and within each species.
 <br>
 <br>
 
