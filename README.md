@@ -51,8 +51,15 @@ ___
 
 *   Problem 3: Comparing Species Using t-Tests
 
+    This part investigates the differences in petal length and petal width between the three Iris species through statistical hypothesis testing. 
+    By performing independent-samples t-tests, the analysis compares the mean petal length and mean petal width between each pair of species.
+
+    The goal is to determine whether the differences between species are statistically significant using a significance level of 0.05, and to interpret the results of each comparison.
+
 <br>
--
+<br>
+
+___
 <br>
 <br>
 
